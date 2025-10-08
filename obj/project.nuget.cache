@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "zafaLK0GMiA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\VICTUS\\OneDrive\\Desktop\\BlazingPizzaServer\\BlazingPizza.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\VICTUS\\.nuget\\packages\\system.net.http.json\\8.0.0\\system.net.http.json.8.0.0.nupkg.sha512",
+    "C:\\Users\\VICTUS\\.nuget\\packages\\system.text.encodings.web\\8.0.0\\system.text.encodings.web.8.0.0.nupkg.sha512",
+    "C:\\Users\\VICTUS\\.nuget\\packages\\system.text.json\\8.0.0\\system.text.json.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

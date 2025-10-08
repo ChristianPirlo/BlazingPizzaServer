@@ -1,0 +1,3 @@
+namespace BlazingPizza.Data;
+public class PizzaSpecial
+{            public int Id { get; set; }            public string Name { get; set; } = string.Empty;            public string Description { get; set; } = string.Empty;            public decimal BasePrice { get; set; }                        public string ImageUrl { get; set; } = "https://via.placeholder.com/200";            public int MinimumSize { get; set; } = 8;            public int MaximumSize { get; set; } = 16;            public int DefaultSize { get; set; } = 12;            public string GetFormattedBasePrice() => BasePrice.ToString("C");        }
